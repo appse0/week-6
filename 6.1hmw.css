@@ -1,0 +1,84 @@
+.container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.box1 {
+    width: 200px;
+    height: 200px;
+    background-color: rgb(237, 176, 217);
+    box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.5);
+}
+.box2 {
+    width: 200px;
+    height: 200px;
+    background-color: rgb(237, 176, 217);
+    box-shadow: 0px 0px 5px 30px rgba(0, 0, 0, 0.5);
+}
+.box3 {
+    width: 200px;
+    height: 200px;
+    background-color: rgb(237, 176, 217);
+    box-shadow: 20px 20px 3px 0px rgba(0, 0, 0, 0.5);
+}
+h2 {
+    text-shadow: 0px 0px 10px rgb(237, 7, 160);
+}
+h3 {
+    text-shadow: 10px 10px 20px rgb(237, 7, 160);
+}
+.container3 {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.box13 {
+    width: 200px;
+    height: 200px;
+    background: linear-gradient(to right, rgb(237, 176, 217), rgb(0, 0, 0));
+}
+.box23 {
+    width: 200px;
+    height: 200px;
+    background: linear-gradient(45deg, rgb(237, 176, 217), rgb(0, 0, 0));
+}
+.box33 {
+    width: 200px;
+    height: 200px;
+    background: linear-gradient(to top right, rgb(237, 176, 217), rgb(0, 0, 0));
+}
+.box13 {
+    width: 200px;
+    height: 200px;
+    background: linear-gradient(to right, rgb(237, 176, 217), rgb(0, 0, 0));
+}
+.box23 {
+    width: 200px;
+    height: 200px;
+    background: linear-gradient(45deg, rgb(237, 176, 217), rgb(0, 0, 0));
+}
+.box33 {
+    width: 200px;
+    height: 200px;
+    background: linear-gradient(to top right, rgb(237, 176, 217), rgb(0, 0, 0));
+}
+.container4 {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.box14 {
+    width: 200px;
+    height: 200px;
+    background: radial-gradient(circle, rgb(237, 176, 217), rgb(0, 0, 0));
+}
+.box24 {
+    width: 200px;
+    height: 200px;
+    background: radial-gradient(circle at top right, rgb(237, 176, 217), rgb(0, 0, 0));
+}
+.box34 {
+    width: 200px;
+    height: 200px;
+    background: radial-gradient(ellipse at left, rgb(237, 176, 217), rgb(0, 0, 0));
+}
