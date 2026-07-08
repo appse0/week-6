@@ -1,0 +1,92 @@
+body {
+   display: flex;
+   flex-direction: column;
+   gap: 60px;
+   justify-content: space-around;
+   padding: 30px;
+}
+.rotate {
+   width: 100px;
+   height: 100px;
+   background-color: blue;
+   animation: rotate 2s infinite linear;
+}
+@keyframes rotate {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(180deg);
+    }
+}
+
+.scale {
+   width: 100px;
+   height: 100px;
+   background-color: green;
+   border-radius: 50%;
+   animation: scale 2s infinite alternate;
+}
+@keyframes scale {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.5);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+.translate {
+   width: 100px;
+   height: 100px;
+   background-color: yellow;
+   border-radius: 50%;
+   animation: translate 2s infinite ease-in-out;
+}
+@keyframes translate {
+    0% {
+        transform: translateX(0);
+    }
+    50% {
+        transform: translateX(300px);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+.skew {
+   width: 100px;
+   height: 100px;
+   background-color: red;
+   animation: skew 2s infinite alternate;
+}
+
+@keyframes skew {
+    0% {
+        transform: skewX(20deg);
+    }
+    50% {
+        transform: skewX(-20deg);
+    }
+    100% {
+        transform: skewX(20deg);
+    }
+}
+
+
+.block {
+    width: 100px;
+    height: 100px;
+    background-color: purple;
+}
+
+.block:hover {
+    background-color: pink;
+    transition: background-color 1s ease-in-out;
+}
+
+
+
+
