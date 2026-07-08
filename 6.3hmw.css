@@ -1,0 +1,45 @@
+p::before {
+    content: "This is a pseudo element";
+    display: block;
+    color: red;
+    font-style: bold;
+}
+h2::after {
+    content: "(●'◡'●)💕";
+    display: block; 
+}
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    position: relative;
+    left: 20px;
+}
+
+.box::after {   /*ставит элемент после блока*/
+    content: "";
+    width: 120px;
+    height: 2px;
+    background-color: black;
+    display: block;
+    position: absolute;
+    top: -10px;
+    left: -10px;
+}
+.box::before {   /*ставит элемент перед блоком*/
+    content: "";
+    width: 120px;
+    height: 2px;
+    background-color: black;
+    display: block;
+    position: absolute;
+    bottom: -10px;
+    left: -10px;
+}
+h3::first-letter {  /*меняет первую букву элемента*/
+    color: red;
+    font-size: 2em;
+}
+
+
+
